@@ -11,7 +11,7 @@
 ### Add Required Update Sites
 Select "Install New Software ..." from the Eclipse menu and use the "Add ..." button to add two update sites:
 * JBoss Tools Integration Stack
-  * URL : http://download.jboss.org/jbosstools/updates/development/luna/integration-stack/aggregate/4.2.3.Final/earlyaccess/withreferences/
+  * URL : http://download.jboss.org/jbosstools/updates/development/luna/integration-stack/aggregate/4.2.1.Final/earlyaccess/withreferences/
 * Fuse Tooling Nightly Site
   * URL : http://download.jboss.org/jbosstools/updates/integration/luna/integration-stack/fuse-tooling/7.3.0/all/repo/
 
