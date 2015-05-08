@@ -5,10 +5,10 @@
 
 ## Eclipse Luna / JBDS 8
 
-### Prerequisites
+#### Prerequisites
 * Eclipse Luna or JBDS 8 Installed.  We recommend [JBoss Developer Studio 8](http://tools.jboss.org/downloads/).
 
-### Add Required Update Sites
+#### Add Required Update Sites
 Select "Install New Software ..." from the Eclipse menu and use the "Add ..." button to add two update sites:
 * JBoss Tools Integration Stack
   * URL : http://download.jboss.org/jbosstools/updates/development/luna/integration-stack/aggregate/4.2.1.Final/earlyaccess/withreferences/
