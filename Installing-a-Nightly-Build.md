@@ -1,3 +1,5 @@
+## Eclipse Luna / JBDS 8 ##
+
 ### Prerequisites
 * Eclipse Luna or JBDS 8 Installed.  We recommend [JBoss Developer Studio 8](http://tools.jboss.org/downloads/).
 
