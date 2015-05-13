@@ -1,0 +1,15 @@
+
+- forge tooling
+- test end-to-end on karaf
+- built-in transformation functions
+- concat
+- using existing mapping in wizard
+- conditional mapping
+- vector -> scalar mapping
+- scalar -> vector mapping
+- variable -> vector mapping
+- expression -> vector mapping
+- expressions : access to original data and marshalled object
+- make it easier to create/browse for scripts on expressions
+- SY tooling and runtime support
+- Date formats for String -> Date
