@@ -1,10 +1,10 @@
 
+- move relevant issues from old repository 
 - forge tooling
-- test end-to-end on karaf
+- document testing procedures and coverage
 - built-in transformation functions
 - concat
-- using existing mapping in wizard
-- conditional mapping
+- using existing mapping in wizard (validation is important)
 - vector -> scalar mapping
 - scalar -> vector mapping
 - variable -> vector mapping
