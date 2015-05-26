@@ -13,3 +13,7 @@
 - make it easier to create/browse for scripts on expressions
 - SY tooling and runtime support
 - Date formats for String -> Date
+- unit testing for plugin
+- integrate fuse transformation test with camel test wizard
+- automatically map parent elements
+- 
