@@ -1,5 +1,4 @@
 
-- move relevant issues from old repository 
 - forge tooling
 - document testing procedures and coverage
 - built-in transformation functions
