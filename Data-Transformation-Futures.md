@@ -16,4 +16,3 @@
 - unit testing for plugin
 - integrate fuse transformation test with camel test wizard
 - automatically map parent elements
-- 
