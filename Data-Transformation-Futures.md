@@ -15,3 +15,4 @@
 - unit testing for plugin
 - integrate fuse transformation test with camel test wizard
 - automatically map parent elements
+- pick up additions in TP for JBTIS 9
